@@ -1,7 +1,8 @@
 # Gomoku Game
 A Python-based Gomoku (Five-in-a-Row) game with a Smart Machine opponent.
 
-<img width="1015" height="963" alt="Image" src="https://github.com/user-attachments/assets/8ba572a9-4458-4961-98e1-33be698ff961" />
+![Apr-05-2026 17-16-14](https://github.com/user-attachments/assets/7f311621-5b99-43a4-a102-ecfc21112d25)
+
 
 ## How to Play
 1. Install requirements: `pip install flask`
